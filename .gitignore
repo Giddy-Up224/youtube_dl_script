@@ -1,0 +1,4 @@
+vid/*
+venv/*
+.venv/*
+user_config.ini
