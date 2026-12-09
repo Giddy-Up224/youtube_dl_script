@@ -6,7 +6,7 @@ See the SETUP.md file for setup instructions.
 
 ## Usage
 
-Create a copy of the `user_config_template.ini` and rename it to `user_config.ini`. Change channel_url and download_directory to match your requirements.
+Create a copy of the `user_config_template.ini` and rename it to `user_config.ini`. Change `channel_url` and `download_directory` to match your requirements.
 
 ## Troubleshooting
 
